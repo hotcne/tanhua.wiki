@@ -6,10 +6,12 @@
 
 探花站长建议狼友Ctrl + D收藏本页面，本页随时更新最新地址，永远找到回家路
 
-探花最新地址一点击此处 https://tanhuax.com/
+探花最新地址一点击此处 https://tanhua555.com/
 
-探花最新地址二点击此处 https://tanhua2.com/
+探花最新地址二点击此处 https://tanhua998.com/
 
 探花最新地址三点击此处 https://tanhua9.com/
+
+探花最新地址四点击此处 https://tanhua6x.com/
 
 探花提醒您请注意，永久地址一定要加https
